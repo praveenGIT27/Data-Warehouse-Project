@@ -5,8 +5,6 @@ A modern data warehouse built on **SQL Server** using the **Medallion Architectu
 
 ## Architecture
 
-![Data Architecture](docs/data_architecture.png)
-
 | Layer | Purpose | Object type | Load method | Transformations |
 |---|---|---|---|---|
 | **Bronze** | Raw data, exactly as it arrives from the source | Tables | Batch, full load (truncate & insert) | None |
@@ -71,18 +69,6 @@ SQL-DataWareHouse-Project/
 5. Run the scripts in `tests/` to validate the results.
 
 ---
-
-## Project Status
-
-- [x] Requirements analysis
-- [x] Data architecture design (Draw.io)
-- [x] Git repository setup
-- [ ] Database and schemas
-- [ ] Bronze layer
-- [ ] Silver layer
-- [ ] Gold layer
-- [ ] Data catalog and data flow documentation
-
 ---
 
 ## Tools
